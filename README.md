@@ -1,7 +1,7 @@
 # Personal Generative AI Portfolio
 
-- **Name:** [Enter your name]
-- **Course / Batch:** [Enter your course and batch]
+- **Name:** JYOTHISHA B
+- **Course / Batch:** BE Electronics and Communication(ECE) / 2028-CP(2)-AJ-TI03
 - **GitHub:** https://github.com/Jyo0509/PDFStudyNotesGenerator
 
 ## Skills practised
