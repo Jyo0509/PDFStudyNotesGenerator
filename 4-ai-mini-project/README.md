@@ -59,3 +59,24 @@ Future Scope
 - Flashcard generation.
 - OCR for scanned PDFs.
 - Better formatting for tables and columns.
+
+
+Test Results
+
+The application was tested with three PDF files.
+
+Test Input| Result
+Sample2.pdf| Passed – PDF text extracted
+Java Data Structures PDF (3 pages)| Passed – notes generated
+Java OOP PDF (3 pages)| Passed – notes generated
+
+Save Test: Generated notes were successfully saved as TXT files.
+
+Screenshots:
+
+- "java-oop-test.png"
+- "java-data-structures-test.png"
+
+Observed limitation: The current Java application extracts and formats PDF text into bullet-style notes. It does not yet connect to an AI model or generate AI summaries.
+
+Future improvement: Integrate an AI summarization step and test the improved application again.
