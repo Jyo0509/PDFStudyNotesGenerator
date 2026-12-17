@@ -1,23 +1,31 @@
-AI Coding
+AI Coding Evidence
 
 Project
 
 PDF Study Notes Generator
 
-Tools Used
+How I used AI
+
+I used an AI assistant to help me understand Java programming, create the PDF text extraction logic, develop the Swing GUI, and troubleshoot errors.
+
+Code development
+
+The application uses:
 
 - Java
-- Eclipse IDE
-- Generative AI assistance
+- Apache PDFBox 3.0.8
+- Java Swing
 
-AI-Assisted Coding
+The application allows the user to choose a PDF, extract its text, display organized notes, and save the notes as a text file.
 
-Generative AI was used to help understand Java code, develop program logic and troubleshoot coding issues.
+Bug encountered
 
-Bug Identification and Fix
+Initially, PDFBox showed an error while opening the original PDF file.
 
-This section will document one actual coding bug, how it was identified, the correction made and the result after testing.
+How I fixed it
 
-Learning
+I checked the input PDF and converted the original document into a valid PDF using Microsoft Word's Print to PDF option. I then tested the application with the converted PDF.
 
-I learned how to understand AI-generated code, test program functionality and identify errors.
+What I learned
+
+I learned that errors can come from the input file as well as the Java code. I also learned to test the application with a valid PDF file.
