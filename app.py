@@ -40,7 +40,7 @@ if uploaded_file:
 
             with st.spinner("Gemini AI is generating your study notes..."):
                 response = client.models.generate_content(
-                    model="gemini-2.5-flash",
+                    model="gemini-3.5-flash-lite",
                     contents=(
                         "Create clear and useful study notes from this PDF. "
                         "Include important concepts, headings, key points, "
