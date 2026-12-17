@@ -27,3 +27,43 @@ A Java Swing desktop application that lets a user select a PDF, extracts its tex
 
 ## Before final submission
 Add real screenshots; test at least two more PDFs and record actual results; replace student placeholders; ask the trainer what to enter for Project Live URL because this is a desktop app, not a hosted website.
+
+
+## AI PDF Study Notes Generator – Streamlit Deployment
+
+### Project Description
+A web-based application that uses Google Gemini AI to generate study notes from uploaded PDF documents.
+
+### Technologies Used
+- Python
+- Streamlit
+- Google Gemini API
+- PyPDF
+
+### How It Works
+1. Upload a PDF document.
+2. The application extracts text from the PDF.
+3. Gemini AI analyzes the extracted text.
+4. The application generates organized study notes.
+5. Download the generated notes as a TXT file.
+
+### Live Project
+https://pdfstudynotesgenerator-lcchtmybgnod2mhwf845xr.streamlit.app
+
+### Testing Results
+
+| Test Input | Result |
+|---|---|
+| Java OOP PDF | Passed |
+| Java Data Structures PDF | Passed |
+| AI note generation | Passed |
+| Download study notes | Passed |
+
+### Responsible AI
+- The application uses Gemini AI to generate notes from uploaded PDF text.
+- Users should verify important information against the original PDF.
+- API keys are stored securely using Streamlit Secrets.
+- Avoid uploading confidential or sensitive documents.
+
+### Known Limitation
+The current version extracts up to 30,000 characters of PDF text for AI processing. Scanned PDFs without extractable text may not work.
