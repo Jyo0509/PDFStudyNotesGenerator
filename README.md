@@ -1,42 +1,29 @@
-PDF Study Notes Generator
+# Personal Generative AI Portfolio
 
-Project Description
+- **Name:** [Enter your name]
+- **Course / Batch:** [Enter your course and batch]
+- **GitHub:** https://github.com/Jyo0509/PDFStudyNotesGenerator
 
-PDF Study Notes Generator is a Java-based application that extracts text from PDF files and generates organized study notes automatically.
+## Skills practised
+Java, Java Swing, Eclipse, Apache PDFBox 3.0.8, prompt writing, AI-assisted learning and troubleshooting, testing, and documenting limitations.
 
-Features
+## Portfolio
+- [1. Prompt templates](1-prompt-templates/README.md)
+- [2. AI coding and debugging](2-ai-coding/README.md)
+- [3. Productivity samples](3-productivity/README.md)
+- [4. AI mini-project](4-ai-mini-project/README.md)
+- [5. Reflection](5-reflection.md)
 
-- Select a PDF file from your computer.
-- Extract text from PDF documents.
-- Generate study notes automatically.
-- Display generated notes in a simple graphical interface.
-- Save notes as a text file.
+## Project: PDF Study Notes Generator
+A Java Swing desktop application that lets a user select a PDF, extracts its text with Apache PDFBox, displays it as bullet-style lines, and saves it as a text file.
 
-Technologies Used
+**Important accuracy note:** The current app uses PDF extraction and simple line formatting. It does not call an AI model or API. Its output is not AI-generated semantic summarisation. AI assistance was used during learning, planning and troubleshooting.
 
-- Java
-- Java Swing
-- Apache PDFBox 3.0.8
-- Eclipse IDE
+## Run
+1. Open the project in Eclipse.
+2. Add Apache PDFBox 3.0.8 to the build path.
+3. Run `Main.java`.
+4. Choose a valid PDF, generate notes, review them, and save the text file.
 
-Project Files
-
-- "Main.java" – Main Java source code.
-- "Sample2.pdf" – Sample PDF used for testing.
-
-How to Run
-
-1. Open the project in Eclipse IDE.
-2. Add Apache PDFBox 3.0.8 to the project build path.
-3. Run "Main.java".
-4. Click Choose PDF and select a PDF file.
-5. Click Generate Notes.
-6. Click Save Notes to save the generated notes.
-
-Output
-
-The application extracts PDF text and generates study notes that can be saved as a text file.
-
-Author
-
-Project developed as a Java application.
+## Before final submission
+Add real screenshots; test at least two more PDFs and record actual results; replace student placeholders; ask the trainer what to enter for Project Live URL because this is a desktop app, not a hosted website.
